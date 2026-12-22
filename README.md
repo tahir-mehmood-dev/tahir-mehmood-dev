@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tahir 👋
 
-<!--
-**tahir-mehmood-dev/tahir-mehmood-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer with almost 20 years in telecom data systems (mediation, billing,
+call-record pipelines) and Python automation for clients.
 
-Here are some ideas to get you started:
+**What I build**
+- ETL pipelines with validation, deduplication, reconciliation and alerts
+- Production data collectors on Google Cloud Run + Cloud Scheduler, loading PostgreSQL/Supabase
+- API integrations (Shopify GraphQL, REST, OAuth) with dry runs and safety checks
+- Excel / Google Sheets reporting automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Recent:** built and deployed a live retail menu data collector for a US client:
+14 websites, 3 refreshes a day, 126/126 scheduled runs completed in a 3-day production soak, 384 tests.
+
+**Tech:** Python · SQL (Oracle, MySQL, PostgreSQL) · Google Cloud Run · Supabase · pandas · REST/GraphQL APIs · Linux
+
+📌 Pinned: [etl-data-quality-pipeline](https://github.com/tahir-mehmood-dev/etl-data-quality-pipeline)
+
+Top Rated on Upwork: 4.9★ across 92 reviews
