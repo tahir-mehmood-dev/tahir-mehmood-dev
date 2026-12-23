@@ -1,7 +1,6 @@
 # Hi, I'm Tahir 👋
 
-Data engineer with almost 20 years in telecom data systems (mediation, billing,
-call-record pipelines) and Python automation for clients.
+Data engineer with almost 20 years in telecom data systems and Python automation for clients.
 
 **What I build**
 - ETL pipelines with validation, deduplication, reconciliation and alerts
